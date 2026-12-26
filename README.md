@@ -1,5 +1,9 @@
 # DevOps Final – Đề 001: Quản lý phòng Lab
 
+**Website đang chạy:** http://13.236.217.53:8093 (API: http://13.236.217.53:8093/api/labs)
+
+**Sinh viên:** Trần Văn Mạnh - 20235776 - K68CNTTVN03
+
 Bộ mã nguồn khởi đầu cho bài thi **Hackathon DevOps Fundamentals – Cuối kỳ**.
 Ứng dụng hiển thị **danh sách phòng lab** lấy từ MySQL thông qua Spring Boot, trả về **dạng JSON** qua Nginx (reverse proxy).
 
